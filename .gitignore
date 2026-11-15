@@ -1,0 +1,5 @@
+*.bin
+*.chd
+*.iso
+*.img
+.DS_Store
