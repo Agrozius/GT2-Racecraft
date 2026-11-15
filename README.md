@@ -4,7 +4,7 @@ Unofficial fan modification by **Adenissimo**.
 
 ## Download
 
-**[GT2-Racecraft-v1.0.zip](GT2-Racecraft-v1.0.zip)** (click it, then the download button). It holds the patch, the .cue file and this guide.
+**[Download GT2-Racecraft-v1.0.zip](https://github.com/Agrozius/GT2-Racecraft/raw/main/GT2-Racecraft-v1.0.zip)** (66 MB). It holds the patch, the .cue file and this guide.
 No game files are included: you patch your own copy.
 
 
