@@ -140,7 +140,8 @@ All 5 circuits feature GT2-matched lighting and shading, trackside scenery, tune
 
 - **Adenissimo** (*Adenchik* in online games) — Racecraft design, tuning, cars, tracks, audio, and testing.
 - **xdelta** (Joshua MacDonald), **Delta Patcher**, **MultiPatch** — patching tools.
-- ### 3D Car Models
+
+### 3D Car Models
 - **Lamborghini Diablo SV** — adapted for GT2 from ["Lamborghini Diablo [GT2/PSX Style]"](https://sketchfab.com/3d-models/lamborghini-diablo-gt2psx-style-3dddcbac0eda4e2c824a53f24245cbcf) by [Samuel M. Liberato](https://sketchfab.com/SMLiberato), licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Porsche 911 Carrera (993)** — adapted for GT2 from ["Porsche 911 Carrera (993) [GT2/PSX Style]"](https://sketchfab.com/3d-models/porsche-911-carrera-993-gt2psx-style-c44881b9cc6f4e3886b0b1e56c57870f) by [Samuel M. Liberato](https://sketchfab.com/SMLiberato), licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
 - **BMW M5 (E39)** — adapted for GT2 from ["BMW M5 (E39) [GT2/PSX Style]"](https://sketchfab.com/3d-models/bmw-m5-e39-gt2psx-style-59ea3ead89784ec3baa3437ce0093308) by [Samuel M. Liberato](https://sketchfab.com/SMLiberato), licensed under [CC-BY-NC-ND-4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
